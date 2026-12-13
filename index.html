@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDX Live Weather: live weather for VRChat worlds, Windows, Linux and your browser</title>
+<meta name="description" content="EDX Live Weather puts live weather in VRChat worlds, on your Windows desktop, in your Linux terminal and in your browser's toolbar. Free and open source, by Maddie/Matta (E_DX).">
+<meta name="theme-color" content="#160c12">
+<link rel="canonical" href="https://weather.etworks.xyz/">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="etworks.xyz">
+<meta property="og:title" content="EDX Live Weather">
+<meta property="og:description" content="Live weather for VRChat worlds, Windows, the Linux terminal and the browser toolbar. Free and open source.">
+<meta property="og:url" content="https://weather.etworks.xyz/">
+<meta property="og:image" content="https://weather.etworks.xyz/img/board.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "EDX Live Weather",
+ "url": "https://weather.etworks.xyz/", "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "VRChat (Unity), Windows 10 and 11, Linux, Chrome, Firefox",
+ "description": "Live weather for VRChat worlds, the Windows desktop, the Linux terminal and the browser toolbar.",
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+ "codeRepository": "https://github.com/Edx-X11/E_DX-s-weather-script",
+ "author": {"@type": "Person", "name": "Maddie/Matta", "alternateName": "E_DX", "url": "https://etworks.xyz/"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#get">Skip to downloads</a>
+<header class="top">
+  <a class="mark" href="https://etworks.xyz/"><span class="sub">weather</span><span class="apex">.etworks.xyz</span></a>
+  <nav aria-label="Elsewhere">
+    <a href="https://github.com/Edx-X11/E_DX-s-weather-script/wiki">Wiki</a>
+    <a href="https://github.com/Edx-X11/E_DX-s-weather-script">Source</a>
+    <a href="https://etworks.xyz/">All projects</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <h1>EDX Live Weather</h1>
+    <p class="lede">Live weather for <b>VRChat worlds</b>, your <b>Windows</b> desktop, your <b>Linux terminal</b> and your
+      <b>browser's toolbar</b>. The same board everywhere: the temperature, feels-like, humidity and wind, today's high and
+      low, the local time and a three-day forecast, for 48 places or your own location.</p>
+    <p class="actions">
+      <a class="btn" href="#get">Get it</a>
+      <a class="btn ghost" href="https://github.com/Edx-X11/E_DX-s-weather-script/releases/latest">Latest release</a>
+    </p>
+    <p class="small">Free and open source under the GPL-3.0. No paid tiers, no ads, no tracking.</p>
+  </div>
+  <figure>
+    <img src="img/board.png" width="1200" height="890" alt="The EDX Live Weather board: the current conditions for a city, a three-day forecast and six place buttons, in E_DX Rose colours.">
+    <figcaption>An artist's mockup of the board, drawn from its real layout.</figcaption>
+  </figure>
+</section>
+
+<section id="get" class="get" aria-labelledby="get-h">
+  <h2 id="get-h">Get it</h2>
+  <ol class="ways">
+    <li>
+      <h3>In your VRChat world</h3>
+      <p>Add the listing to the VRChat Creator Companion (or ALCOM), add <b>E_DX Weather Board</b> to your world project, then
+        drag <code>EDX Weather Board.prefab</code> into your scene. Needs Unity 2022.3.22f1 and VRChat Worlds SDK 3.10.4 or newer.</p>
+      <p class="actions">
+        <a class="btn" href="vcc://vpm/addRepo?url=https%3A%2F%2Fedx-x11.github.io%2FE_DX-s-weather-script%2Fvpm.json">Add to VCC</a>
+        <a class="btn ghost" href="https://github.com/Edx-X11/E_DX-s-weather-script/wiki/VRChat-World-Setup">Setup guide</a>
+      </p>
+      <p class="small">Or add this listing by hand: <code>https://edx-x11.github.io/E_DX-s-weather-script/vpm.json</code></p>
+    </li>
+    <li>
+      <h3>On your Windows desktop</h3>
+      <p>Download <code>EDX-Live-Weather_…_x64-setup.exe</code> from the latest release and run it. No admin rights needed.
+        There's also an <code>.msi</code> and a portable <code>.exe</code>. Windows 10 and 11.</p>
+      <p class="actions"><a class="btn ghost" href="https://github.com/Edx-X11/E_DX-s-weather-script/releases/latest">Download for Windows</a></p>
+    </li>
+    <li>
+      <h3>In your browser</h3>
+      <p>The board in a toolbar popup, with the temperature on the button. For Chrome, Edge, Brave and Opera
+        (<code>-chrome.zip</code>) and Firefox (<code>-firefox.xpi</code>).</p>
+      <p class="actions"><a class="btn ghost" href="https://github.com/Edx-X11/E_DX-s-weather-script/releases/latest">Download the extension</a></p>
+    </li>
+    <li>
+      <h3>In your Linux terminal</h3>
+      <p>The same board drawn in your terminal, on any distro (and macOS).</p>
+      <pre><code>tar -xzf edx-weather-linux.tar.gz &amp;&amp; cd edx-weather &amp;&amp; ./install.sh</code></pre>
+      <p class="actions"><a class="btn ghost" href="https://github.com/Edx-X11/E_DX-s-weather-script/releases/latest">Download for Linux</a></p>
+    </li>
+  </ol>
+  <p class="small">Every download is on the <a href="https://github.com/Edx-X11/E_DX-s-weather-script/releases/latest">latest release</a>,
+    with a <code>SHA256SUMS</code> file to check them against.</p>
+</section>
+
+<section class="how" aria-labelledby="how-h">
+  <h2 id="how-h">How it works</h2>
+  <div class="cols">
+    <div>
+      <h3>One small file, every 30 minutes</h3>
+      <p>VRChat worlds can't call a weather service directly: they can't build web addresses while running, can't keep secrets,
+        and only load text from trusted sites. So GitHub fetches the weather for 48 places on a schedule and publishes one small
+        file on GitHub Pages, which VRChat trusts. The board, the apps and the extension all read that file.</p>
+    </div>
+    <div>
+      <h3>My location, without tracking</h3>
+      <p>The <b>My location</b> button asks a small Cloudflare Worker, which works out your approximate area from your connection
+        and returns its weather. It stores nothing. If that isn't possible, the board opens the place whose time zone matches
+        your clock.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>EDX Live Weather is made by <a href="https://maddie.etworks.xyz/">Maddie/Matta (E_DX)</a> in Glasgow. Part of
+    <a href="https://etworks.xyz/">etworks.xyz</a>.</p>
+  <p class="links"><a href="https://github.com/Edx-X11/E_DX-s-weather-script">Source code</a><a href="https://github.com/Edx-X11/E_DX-s-weather-script/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/Edx-X11/E_DX-s-weather-script/issues">Report a problem</a><a href="mailto:matt@etworks.xyz">matt@etworks.xyz</a></p>
+</footer>
+</body>
+</html>
