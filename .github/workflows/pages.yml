@@ -21,7 +21,7 @@ jobs:
       - name: Collect the site
         run: |
           mkdir _site
-          cp -r index.html styles.css favicon.png CNAME .nojekyll robots.txt sitemap.xml img fonts _site/
+          cp -r index.html styles.css edx-load.css edx-load.js edx-logo.png favicon.png CNAME .nojekyll robots.txt sitemap.xml img fonts _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - id: deploy
