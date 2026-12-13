@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; script-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EDX Live Weather: live weather for VRChat worlds, Windows, Linux and your browser</title>
@@ -27,8 +27,11 @@
  "codeRepository": "https://github.com/Edx-X11/E_DX-s-weather-script",
  "author": {"@type": "Person", "name": "Maddie/Matta", "alternateName": "E_DX", "url": "https://etworks.xyz/"}}
 </script>
+<link rel="stylesheet" href="edx-load.css">
+<script src="edx-load.js"></script>
 </head>
 <body>
+<div class="edx-load" aria-hidden="true"><img src="edx-logo.png" width="112" height="112" alt=""><p>EDX Live Weather<span>weather.etworks.xyz</span></p><b><i></i></b></div>
 <a class="skip" href="#get">Skip to downloads</a>
 <header class="top">
   <a class="mark" href="https://etworks.xyz/"><span class="sub">weather</span><span class="apex">.etworks.xyz</span></a>
